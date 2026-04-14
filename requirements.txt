@@ -1,0 +1,12 @@
+pydantic
+starlette
+uvicorn
+sqlalchemy
+fastapi
+python-multipart
+python-jose
+jwt
+pymysql
+passlib
+bycrypt
+python-dotenv
